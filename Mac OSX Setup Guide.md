@@ -1,4 +1,4 @@
-# Setup instructions for the Human Connectome Project Pipeline Scripts (for Mac OSX)
+# Setup Guide for the Human Connectome Project Pipeline Scripts (for Mac OSX)
 
 * Provided by B. Ely from the Icahn School of Medicine at Mount Sinai
 * Edited Date: 10 Sep 2014
