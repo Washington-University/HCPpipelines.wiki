@@ -7,7 +7,6 @@ The HCP Pipelines product is a set of tools (primarily, but not exclusively, she
 For further information, please see:
 * the [README](https://github.com/Washington-University/Pipelines/blob/master/README.md) file for the 
   current release
-* the [[FAQ]]
-* the  for further information.
-
+* the [[FAQ]] and 
+* the [[v3.4.0 Release Notes, Installation, and Usage]] guide
 
