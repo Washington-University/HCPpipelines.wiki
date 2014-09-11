@@ -4,6 +4,6 @@ This is the place for documentation for the HCP Pipelines.
 
 The HCP Pipelines product is a set of tools (primarily, but not exclusively, shell scripts) for processing MRI images for the [Human Connectome Project](http://www.humanconnectome.org).  Among other things, these tools implement the Minimal Preprocessing Pipeline (MPP) described in [Glasser et al. 2013](http://www.ncbi.nlm.nih.gov/pubmed/23668970).
 
-Please see the [README](https://github.com/Washington-University/Pipelines/blob/master/README.md) file for the current release and the FAQ for further information.
+Please see the [README](https://github.com/Washington-University/Pipelines/blob/master/README.md) file for the current release and the [[FAQ]] for further information.
 
 
