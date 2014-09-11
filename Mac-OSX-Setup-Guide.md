@@ -2,6 +2,9 @@
 
 * Provided by B. Ely from the Icahn School of Medicine at Mount Sinai
 * Edited Date: 10 Sep 2014
+* Follow-up questions should be sent to the HCP-Users email list.  
+  Subscribe to the HCP-Users email list at http://humanconnectome.org/contact/#subscribe, then send 
+  a message to the list at hcp-users@humanconnectome.org.
 
 1. Make sure you’ve downloaded the relevant scripts (https://github.com/Washington-University/Pipelines) 
    and put them somewhere useful, e.g. `/Applications/Common-Preprocessing/`
