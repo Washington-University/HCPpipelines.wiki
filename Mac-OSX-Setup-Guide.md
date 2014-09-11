@@ -69,13 +69,11 @@
  
             sudo easy_install nibabel
 
-12. If you don’t already have it, install FreeSurfer (latest version = 5.3.0 as of this writing). Can 
-    be downloaded here [http://surfer.nmr.mgh.harvard.edu/fswiki/Download](http://surfer.nmr.mgh.harvard.edu/fswiki/Download) 
-    Follow standard install instructions (ignore part about configuring the bash profile for now – will
-    do in step 19).
+12. If you don’t already have it, install FreeSurfer version 5.3.0-HCP which is available at  
+    [ftp://surfer.nmr.mgh.harvard.edu/pub/dist/freesurfer/5.3.0-HCP](ftp://surfer.nmr.mgh.harvard.edu/pub/dist/freesurfer/5.3.0-HCP)
 
-    **Actually, you should install FreeSurfer version 5.3.0-HCP available at 
-     [ftp://surfer.nmr.mgh.harvard.edu/pub/dist/freesurfer/5.3.0-HCP](ftp://surfer.nmr.mgh.harvard.edu/pub/dist/freesurfer/5.3.0-HCP)**
+    Follow the standard installation instructions (ignore part about configuring the bash profile 
+    for now – will do in step 19).
     
 13. Obtain a FreeSurfer license file by filling out this form https://surfer.nmr.mgh.harvard.edu/registration.html and save it to the FreeSurfer directory
 
