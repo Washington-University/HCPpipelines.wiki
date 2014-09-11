@@ -48,7 +48,7 @@
    If it doesn’t contain the following line, add it and save as above
 
            # initialize with .bashrc
-	   . ~/.bashrc
+           . ~/.bashrc
 
    Then quit/relaunch terminal and try `selfupdate` command again.
 
