@@ -14,7 +14,8 @@
 12. [What is the status of MultiModal Surface Matching (MSM)?](#12-what-is-the-status-of-multimodal-surface-matching-msm)
 13. [What is next for the HCP Pipelines?](#13-what-is-next-for-the-hcp-pipelines)
 14. [How do I learn more about the HCP Pipelines and cite them?](#14-how-do-i-learn-more-about-the-hcp-pipelines-and-cite-them)
-15. [I have a question not listed here about the HCP Pipelines, where do I ask it?](#15-i-have-a-question-not-listed-here-about-the-hcp-pipelines-where-do-i-ask-it)
+15. [What can I do about mris_make_surfaces giving me a cannot open shared object file error](#15-what-can-i-do-about-mris_make_surfaces-giving-me-a-cannot-open-shared-object-file-error)
+16. [I have a question not listed here about the HCP Pipelines, where do I ask it?](#16-i-have-a-question-not-listed-here-about-the-hcp-pipelines-where-do-i-ask-it)
 
 <a id="1-why-were-the-hcp-pipelines-generated">
 ## 1. Why were the HCP Pipelines generated?
@@ -205,8 +206,14 @@ Webster M, Polimeni JR, Van Essen DC, Jenkinson M, WU-Minn HCP Consortium. The m
 preprocessing pipelines for the Human Connectome Project. <i>Neuroimage</i>. 2013 Oct 15;80:105-24.
 PubMed PMID: [23668970][GlasserEtAl]; PubMed Central PMCID: PMC3720813.
 
-<a id="15-i-have-a-question-not-listed-here-about-the-hcp-pipelines-where-do-i-ask-it">
-## 15. I have a question not listed here about the HCP Pipelines, where do I ask it?
+<a id="15-what-can-i-do-about-mris_make_surfaces-giving-me-a-cannot-open-shared-object-file-error">
+## 15. What can I do about mris_make_surfaces giving me a cannot open shared object file error?
+</a>
+
+Please read the following [post](http://www.mail-archive.com/hcp-users@humanconnectome.org/msg00782.html) to the HCP-Users email list.
+
+<a id="16-i-have-a-question-not-listed-here-about-the-hcp-pipelines-where-do-i-ask-it">
+## 16. I have a question not listed here about the HCP Pipelines, where do I ask it?
 </a>
 
 Subscribe to the HCP-Users email list at
