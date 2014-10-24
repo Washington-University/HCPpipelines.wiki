@@ -1,6 +1,6 @@
 # Version Numbering Policy for the Human Connectome Project Pipeline Scripts
 
-Starting with the first officially released version of this project (v3.4.0), the version numbering scheme is intended to be as follows: `v<major>.<minor>.<bug-fix>`.  
+Starting with the first officially released version of this project, `v3.4.0`, the version numbering scheme is intended to be as follows: `v<major>.<minor>.<bug-fix>`.  
 
 So, for example: 
 
