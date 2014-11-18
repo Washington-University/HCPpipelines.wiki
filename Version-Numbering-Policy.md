@@ -9,3 +9,5 @@ So:
 * Going from version `v3.4.x` to `v3.4.x+1` would imply no functionality change other than a bug fix to make `v3.4.x` what it "should have been".
 
 For example, version `v3.4.1` is a bug-fix release that changes no script or tool functionality whatsoever, but instead fixes a "bug" with where the external documentation (installation information, usage notes, FAQ, etc.) is located.
+
+See [Semantic Versioning 2.0.0](http://semver.org/) for further guidelines.
