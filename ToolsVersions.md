@@ -20,8 +20,10 @@ PreProcessing pipelines are described in [Glasser et al.][GlasserEtAl].
 Each pipeline uses a set of tools such as the [FMRIB Software Library][FSL] (a.k.a. 
 [FSL][FSL]) and [FreeSurfer][FreeSurfer] to perform its tasks. This document is 
 intended to help in understanding and duplicating the results of these runs by
-providing a list of the versions of tools used for each of the pipelines.
-
+providing a list of the versions of tools used for each of the pipeline runs 
+for data released as part of the HCP Data Releases.  In particular, this document
+covers the tools used for pipeline runs of data included in the HCP 500 Subjects and 
+900 Subjects Data Releases.
 
 -----
 
@@ -29,7 +31,11 @@ providing a list of the versions of tools used for each of the pipelines.
 ## Structural Preprocessing
 </a>
 
-there 
+The first step in processing the released data is to run the Structural Preprocessing Pipeline.
+
+* HCP Pipeline Scripts VERsion: XX.XX
+* FreeSurfer Version:
+* FSL Version:
 
 
 
