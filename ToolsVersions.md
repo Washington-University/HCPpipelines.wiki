@@ -3,7 +3,7 @@
 
 ## Table of Contents
 
-# [Introduction](#intro)
+* [Introduction](#intro)
 * [Structural Preprocessing](#structural-preprocessing)
 
 
