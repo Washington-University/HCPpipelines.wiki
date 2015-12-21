@@ -3,7 +3,9 @@
 
 ## Table of Contents
 
-# [Structural Preprocessing](#structural-preprocessing)
+# [Introduction](#intro)
+* [Structural Preprocessing](#structural-preprocessing)
+
 
 
 -----
@@ -11,7 +13,9 @@
 ## Introduction
 </a>
 
-hello 
+The data released by the Human Connectome Project [HCP][HCP] has been processed using 
+the scripts in this [repository][repo]. The initial set of pipelines, the Minimal
+PreProcessing pipelines are described in [Glasser et al.][GlasserEtAl].
 
 -----
 
@@ -26,3 +30,7 @@ there
 -----
 
 <!-- References -->
+
+[HCP]: http://www.humanconnectome.org
+[repo]: https://github.com/Washington-University/Pipelines
+[GlasserEtAl]: http://www.ncbi.nlm.nih.gov/pubmed/23668970
