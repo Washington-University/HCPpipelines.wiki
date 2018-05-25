@@ -141,11 +141,17 @@ modifications directed at combining 3T and 7T data in the same subjects.
 
 ## 12. What is the status of MultiModal Surface Matching (MSM)?
 
-The current release of the HCP data uses MSMSulc for surface alignment, but MSM
-has not yet been publicly released. MSMSulc offers improvements over standard
-FreeSurfer-based alignment in that there is substantially less surface distortion
-and slightly better alignment of cortical areas across subjects (Robinson et al., Neuroimage, 2014).
-We hope the MSM algorithm will be released soon.
+The current release of the HCP Pipeline Scripts aligns surfaces to template spaces
+using MSM; specifically the refined 2018 version ([Robinson et al., <i>Neuroimage</i>, 2018][RobinsonEtAl2018]),
+which builds upone ([Robinson et al., <i>Neuroimage</i>, 2014][RobinsonEtAl2014]).
+MSM offers improvements over standard FreeSurfer-based alignment in that there is
+substantially less surface distortion and improved alignment of cortical areas
+across subjects.
+
+Code is available:
+[https:://github.com/ecr05/MSM_HOCR_macOSX](https:://github.com/ecr05/MSM_HOCR_macOSX).
+For compiled binaries see:
+[https:://github.com/ecr05/MSM_HOCR_macOSX/releases](https:://github.com/ecr05/MSM_HOCR_macOSX/releases).
 
 ## 13. What is next for the HCP Pipelines?
 
@@ -178,3 +184,5 @@ then send a message to the list at [hcp-users@humanconnectome.org](mailto:hcp-us
 
 [GlasserEtAl]: http://www.ncbi.nlm.nih.gov/pubmed/23668970
 [JovicichEtAl]: https://surfer.nmr.mgh.harvard.edu/pub/articles/jovicich_neuroimage_2006.pdf
+[RobinsonEtAl2018]: https://www.ncbi.nlm.nih.gov/pubmed/29100940
+[RobinsonEtAl2014]: https://www.ncbi.nlm.nih.gov/pubmed/24939340
