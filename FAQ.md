@@ -143,15 +143,15 @@ modifications directed at combining 3T and 7T data in the same subjects.
 
 The current release of the HCP Pipeline Scripts aligns surfaces to template spaces
 using MSM; specifically the refined 2018 version ([Robinson et al., <i>Neuroimage</i>, 2018][RobinsonEtAl2018]),
-which builds upone ([Robinson et al., <i>Neuroimage</i>, 2014][RobinsonEtAl2014]).
+which builds upon ([Robinson et al., <i>Neuroimage</i>, 2014][RobinsonEtAl2014]).
 MSM offers improvements over standard FreeSurfer-based alignment in that there is
 substantially less surface distortion and improved alignment of cortical areas
 across subjects.
 
 Code is available:
-[https:://github.com/ecr05/MSM_HOCR_macOSX](https:://github.com/ecr05/MSM_HOCR_macOSX).
+[https://github.com/ecr05/MSM_HOCR_macOSX](https://github.com/ecr05/MSM_HOCR_macOSX).
 For compiled binaries see:
-[https:://github.com/ecr05/MSM_HOCR_macOSX/releases](https:://github.com/ecr05/MSM_HOCR_macOSX/releases).
+[https://github.com/ecr05/MSM_HOCR_macOSX/releases](https://github.com/ecr05/MSM_HOCR_macOSX/releases).
 
 ## 13. What is next for the HCP Pipelines?
 
