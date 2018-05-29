@@ -151,7 +151,7 @@ across subjects.
 The PostFreeSurfer phase of Structural Preprocessing uses cortical folding only-based registration (MSMSulc).
 
 Subsequent to Functional Preprocessing and ICA+FIX processing, re-registration is performed in the MSMAll
-pipeline using cortical folding along with myelin map and functional correlation (MSMAll).
+pipeline using cortical folding along with myelin map and resting state functional information (MSMAll).
 
 The MSM code is available at:
 [https://github.com/ecr05/MSM_HOCR_macOSX](https://github.com/ecr05/MSM_HOCR_macOSX).
