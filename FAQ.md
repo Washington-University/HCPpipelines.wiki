@@ -148,9 +148,14 @@ MSM offers improvements over standard FreeSurfer-based alignment in that there i
 substantially less surface distortion and improved alignment of cortical areas
 across subjects.
 
-Code is available:
+The PostFreeSurfer phase of Structural Preprocessing uses cortical folding only-based registration (MSMSulc).
+
+Subsequent to Functional Preprocessing and ICA+FIX processing, re-registration is performed in the MSMAll
+pipeline using cortical folding along with myelin map and functional correlation (MSMAll).
+
+The MSM code is available at:
 [https://github.com/ecr05/MSM_HOCR_macOSX](https://github.com/ecr05/MSM_HOCR_macOSX).
-For compiled binaries see:
+For compiled MSM binaries see:
 [https://github.com/ecr05/MSM_HOCR_macOSX/releases](https://github.com/ecr05/MSM_HOCR_macOSX/releases).
 
 ## 13. What is next for the HCP Pipelines?
