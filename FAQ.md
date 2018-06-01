@@ -154,9 +154,9 @@ Subsequent to Functional Preprocessing and ICA+FIX processing, re-registration i
 pipeline using cortical folding along with myelin map and resting state functional information (MSMAll).
 
 The MSM code is available at:
-[https://github.com/ecr05/MSM_HOCR_macOSX](https://github.com/ecr05/MSM_HOCR_macOSX).
+[https://github.com/ecr05/MSM_HOCR](https://github.com/ecr05/MSM_HOCR).
 For compiled MSM binaries see:
-[https://github.com/ecr05/MSM_HOCR_macOSX/releases](https://github.com/ecr05/MSM_HOCR_macOSX/releases).
+[https://github.com/ecr05/MSM_HOCR/releases](https://github.com/ecr05/MSM_HOCR/releases).
 
 ## 13. What is next for the HCP Pipelines?
 
