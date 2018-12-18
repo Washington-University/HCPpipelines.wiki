@@ -25,55 +25,7 @@ Initially a copy of v3.4.0 Release Notes, Installation, and Usage
 <a id="release-notes">
 ## Release notes
 </a>
-
-1. The HCP Pipelines scripts are being released in essentially the form that they were
-   successfully used for processing data provided in the [Human Connectome Project][HCP]
-   *500 Subjects Data Release*. That processing was done using 64-bit Red Hat Linux version 5.
-
-2. Some improvements to the documentation have been made since they were used for that release.
-
-3. One known difference between these scripts as they were used for the
-   *500 Subjects Data Release* and their currently released form is the version of the
-   `wb_command` from the [Connectome Workbench][Connectome-Workbench] that is used.
-
-   When these scripts were being used for the *500 Subjects Data Release*, Connectome
-   Workbench had not reached its 1.0 release level.  Therefore, we used an earlier
-   version of the `wb_command` for processing data for the data release.  Distributing
-   that older version of the `wb_command` binary as part of this product is less than
-   ideal because that embedded binary is platform specific and is not
-   part of an official Connectome Workbench release.
-
-   If needed, the Red Hat/CentOS specific version of the `wb_command` binary and it
-   associated libraries used are available in older, tagged, pre-release versions of this
-   project.
-
-4. We have begun the process of making the scripts more robust, well-documented, and
-   usable in other environments (other versions of operating systems, other queueing
-   systems, other versions of prerequisite tools, etc.) But that process is not complete.
-   Therefore, we cannot guarantee that you will not have to make modifications to the
-   scripts for them to be used successfully in your environment.
-
-5. A significant part of the value of the open source model of software development
-   is the ability to improve software based on source code level feedback from the
-   community of users. Along those lines, if you find that you do need to make changes
-   to the source code to use the tools successfully, we would welcome feedback and
-   improvement suggestions. (If you have to change something in the scripts to make
-   them work for you, let us know and we'll evaluate how/if to incorporate those
-   changes into the released product.)
-
-   Discussion of HCP Pipeline usage and improvements can be posted to the
-   hcp-users discussion list. Sign up for hcp-users at
-   [http://humanconnectome.org/contact/#subscribe](http://humanconnectome.org/contact/#subscribe)
-
-6. For the HCP 500 Subjects Data Release, FSL version 5.0.6 was used with these
-   scripts. There is a known issue with using FSL 5.0.7 for the Task fMRI Analysis
-   Pipeline. See the [Prerequisites](#prerequisites) section below for further information.
-
-7. Improvements to the internal documentation of these scripts are planned.
-
-8. Validation tests to ensure that your installation is working correctly with at
-   least the sample data are also planned but not yet available.
-
+TBD
 -----
 
 <a id="prerequisites">
@@ -85,21 +37,7 @@ The HCP Pipelines have the following software requirements:
 1. A 64-bit Linux Operating System
 
 2. The [FMRIB Software Library][FSL] (a.k.a. [FSL][FSL]) version
-   5.0.6 installed and configuration file properly sourced.
-
-   **NB: This version of the HCP Pipelines requires version 5.0.6 of FSL, not version
-   5.0.6 or greater. This version of the HCP Pipelines is not fully tested with the
-   any version of FSL other than version 5.0.6. Preliminary testing has detected that
-   there is a difference in behavior between version 5.0.6 of FSL and version 5.0.7
-   of FSL which, while it is an intentional improvement to FSL, is known to cause
-   the Task Analysis pipeline in particular to fail.**
-
-   There is currently a separate branch in this repository named `fsl-5.0.7-changes`.
-   That branch is not yet included in a released version of the code, but it contains
-   changes to the Task Analysis pipeline that we expect will fix that pipeline
-   so that it works with version 5.0.7 of FSL. These changes are not fully tested,
-   but they are available to anyone who wants to run the Task Analysis pipeline
-   and use FSL 5.0.7.
+   6.0 installed and configuration file properly sourced.
 
 3. [FreeSurfer][FreeSurfer] version 5.3.0-HCP available at
    [ftp://surfer.nmr.mgh.harvard.edu/pub/dist/freesurfer/5.3.0-HCP](ftp://surfer.nmr.mgh.harvard.edu/pub/dist/freesurfer/5.3.0-HCP)
@@ -113,7 +51,9 @@ The HCP Pipelines have the following software requirements:
    slightly different version of the `mris_make_surfaces` program than is part
    of the standard FreeSurfer 5.3.0 release.**
 
-4. [Connectome Workbench][Connectome-Workbench] version 1.0
+   **NB: FreeSurfer 6.0 is currently not compatible with the HCP Pipelines, but this will change soon.**
+
+4. [Connectome Workbench][Connectome-Workbench] version 1.3.2
 
    The HCP Pipelines scripts use the `wb_command` which is part of the Connectome Workbench.
    They locate the `wb_command` using an environment variable. Instructions for setting
