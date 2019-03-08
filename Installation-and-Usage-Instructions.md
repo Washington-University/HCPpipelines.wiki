@@ -37,21 +37,16 @@ The HCP Pipelines have the following software requirements:
 1. A 64-bit Linux Operating System
 
 2. The [FMRIB Software Library][FSL] (a.k.a. [FSL][FSL]) version
-   6.0 installed and configuration file properly sourced.
+   6.0.1 or greater installed and configuration file properly sourced.
 
-3. [FreeSurfer][FreeSurfer] version 5.3.0-HCP available at
-   [ftp://surfer.nmr.mgh.harvard.edu/pub/dist/freesurfer/5.3.0-HCP](ftp://surfer.nmr.mgh.harvard.edu/pub/dist/freesurfer/5.3.0-HCP)
+3. [FreeSurfer][FreeSurfer] version 6.0 or greater available at
+   [http://surfer.nmr.mgh.harvard.edu/fswiki/DownloadAndInstall/](http://surfer.nmr.mgh.harvard.edu/fswiki/DownloadAndInstall/)
 
    **NB: You *must* create and install a license file for FreeSurfer by
    visiting and submitting the
    [FreeSurfer registration form](https://surfer.nmr.mgh.harvard.edu/registration.html).**
 
-   **NB: The version of FreeSurfer used is a special release of FreeSurfer which is not
-   part of the normal release cycle.  The 5.3.0-HCP version of FreeSurfer contains a
-   slightly different version of the `mris_make_surfaces` program than is part
-   of the standard FreeSurfer 5.3.0 release.**
-
-   **NB: FreeSurfer 6.0 is currently not compatible with the HCP Pipelines, but this will change soon.**
+   **NB: For now, FreeSurfer 5.3.0-HCP is still supported, but you must use the FreeSurferPipeline-v5.3.0-HCP.sh pipeline script instead.**
 
 4. [Connectome Workbench][Connectome-Workbench] version 1.3.2
 
@@ -117,7 +112,7 @@ The HCP Pipelines have the following software requirements:
 
      * The instructions [here](http://simnibs.de/installation/installfsandfsl) provide
        guidance for installing FreeSurfer on Ubuntu.  If following the instructions
-       there, be sure to download version 5.3.0-HCP of FreeSurfer and not version
+       there, be sure to download version 6.0 of FreeSurfer and not version
        5.1.0 as those instructions indicate.
 
      * Ubuntu (at least starting with version 12.04 and running through version 14.04 LTS)
@@ -130,16 +125,16 @@ The HCP Pipelines have the following software requirements:
 3. Move the compressed tar file that you download to the directory in which you want
    the HCP Pipelines to be installed, e.g.
 
-        $ mv Pipelines-3.4.0.tar.gz ~/projects
+        $ mv Pipelines-4.0.0.tar.gz ~/projects
 
 4. Extract the files from the compressed tar file, e.g.
 
         $ cd ~/projects
-        $ tar xvf Pipelines-3.4.0.tar.gz
+        $ tar xvf Pipelines-4.0.0.tar.gz
 
 5. This will create a directory containing the HCP Pipelines, e.g.
 
-        $ cd ~/projects/Pipelines-3.4.0
+        $ cd ~/projects/Pipelines-4.0.0
         $ ls -F
         DiffusionPreprocessing/  fMRIVolume/      PostFreeSurfer/  TaskfMRIAnalysis/
         Examples/                FreeSurfer/      PreFreeSurfer/   tfMRI/
