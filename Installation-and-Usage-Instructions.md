@@ -1,7 +1,7 @@
 This is a work in progress, please be patient.
 
 # HCP Pipelines
-Initially a copy of v3.4.0 Release Notes, Installation, and Usage
+Initially a copy of v3.4.0 Release Notes, Installation, and Usage (Draft for 4.0.0)
 
 ## Table of Contents
 
