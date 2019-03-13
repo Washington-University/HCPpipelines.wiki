@@ -59,6 +59,8 @@ The HCP Pipelines have the following software requirements:
 
 6. MSM_HOCR v3.0/(github v1.0): https://github.com/ecr05/MSM_HOCR/releases 
 
+7. FSL FIX v 1.0.67+: https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FIX
+
 -----
 
 <a id="notes-on-gradient-nonlinearity-correction">
