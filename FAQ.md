@@ -98,7 +98,7 @@ tradeoffs for this customized scanner.
 All scanners have some level of gradient distortion. Therefore, for maximal anatomical
 fidelity and for comparing data across scanners (which will very likely have different
 gradient distortion levels), we encourage researchers to obtain gradient distortion
-coefficients and perform gradient distortion correction (GDC). For Siemens scanners,
+coefficients and perform gradient distortion correction (GDC) [(Jovicich et al., 2006)](https://surfer.nmr.mgh.harvard.edu/pub/articles/jovicich_neuroimage_2006.pdf). For Siemens scanners,
 the gradient coefficients are available on the scanner
 (<code>C:\MedCom\MriSiteData\GradientCoil\coeff.grad</code>).
 
