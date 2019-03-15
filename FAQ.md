@@ -82,16 +82,10 @@ Van Essen & Glasser, Neuroimage, 2013).
 
 ## 7. Can I use the HCP Pipelines to reprocess the HCP data?
 
-Yes, if you get the gradient nonlinearity correction coefficients from Siemens.
-The gradient unwarping code is available at
-[https://github.com/Washington-University/gradunwarp/releases](https://github.com/Washington-University/gradunwarp/releases).
-The gradient unwarping code used by the HCP Pipelines is an HCP-customized
-version of the gradient unwarping code available at
-[https://github.com/ksubramz/gradunwarp](https://github.com/ksubramz/gradunwarp) [(Jovicich et al., 2006)](https://surfer.nmr.mgh.harvard.edu/pub/articles/jovicich_neuroimage_2006.pdf).
+Yes, but for the gradient nonlinearity correction [(Jovicich et al., 2006)](https://surfer.nmr.mgh.harvard.edu/pub/articles/jovicich_neuroimage_2006.pdf) you'll need to get the correction coefficients for the WU-customized 'Connectom' scanner (using the "SC72C" gradient coil) from Siemens, since these coefficients are considered to be proprietary information. To request access to these coefficients, please contact your Siemens collaboration manager or email [John Grinstead](mailto:john.w.grinstead@siemens-healthineers.com). 
 
-The gradient field nonlinearity coefficients for the Connectom Skyra are considered
-by Siemens to be proprietary information. To request access to these coefficients,
-please contact your Siemens collaboration manager or email [John Grinstead](mailto:john.w.grinstead@siemens-healthineers.com). 
+The gradient unwarping code used by the HCP Pipelines is a customized version of the code originally published by Krish Subramaniam (but no longer actively maintained). The HCP-customized version is available at
+[https://github.com/Washington-University/gradunwarp/releases](https://github.com/Washington-University/gradunwarp/releases).
 
 ## 8. What is gradient nonlinearity correction?
 
