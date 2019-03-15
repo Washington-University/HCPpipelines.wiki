@@ -175,8 +175,8 @@ Please read the following [post](http://www.mail-archive.com/hcp-users@humanconn
 
 ## 16. I have a question not listed here about the HCP Pipelines, where do I ask it?
 
-Subscribe to the HCP-Users email list at
-[http://humanconnectome.org/contact/#subscribe](http://humanconnectome.org/contact/#subscribe),
+Search the [hcp-users archive][hcp-users-archive] first.  If you don't find the answer from searching, then subscribe to the HCP-Users email list at
+[http://humanconnectome.org/contact/#subscribe](http://humanconnectome.org/contact/#subscribe) on the bottom right of the page,
 then send a message to the list at [hcp-users@humanconnectome.org](mailto:hcp-users@humanconnectome.org).
 
 <!-- References -->
@@ -185,3 +185,4 @@ then send a message to the list at [hcp-users@humanconnectome.org](mailto:hcp-us
 [JovicichEtAl]: https://surfer.nmr.mgh.harvard.edu/pub/articles/jovicich_neuroimage_2006.pdf
 [RobinsonEtAl2018]: https://www.ncbi.nlm.nih.gov/pubmed/29100940
 [RobinsonEtAl2014]: https://www.ncbi.nlm.nih.gov/pubmed/24939340
+[hcp-users-archive]: https://www.mail-archive.com/hcp-users@humanconnectome.org/
