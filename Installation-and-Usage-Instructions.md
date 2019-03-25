@@ -675,17 +675,13 @@ into that directory.
 <a id="the-ica-fix-pipeline"></a>
 ## The ICA FIX pipeline
 
-
-Resting state fMRI (rfMRI) data can be further processed (after
+fMRI data can be further processed (after
 Functional Preprocessing is complete) using the FMRIB group's
 ICA-based Xnoiseifer - FIX ([ICA FIX](http://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FIX)).
 This processing regressess out motion timeseries and artifact ICA components (ICA
 run using Melodic and components classified using FIX): ([Salimi-Khorshidi et al 2014](http://www.ncbi.nlm.nih.gov/pubmed/24389422))
 
-The [downloadable FIX tar file](http://www.fmrib.ox.ac.uk/~steve/ftp/fix.tar.gz)
-includes the `hcp_fix` file which is a wrapper script for running
-ICA FIX on data that has been run through the HCP Structural and Functional
-Preprocessing.  The hcp_fix script is run with a high-pass filter of 2000.
+See [ICAFIX/README](https://github.com/Washington-University/HCPpipelines/blob/master/ICAFIX/README.md) for further details.
 
 -----
 
@@ -706,6 +702,16 @@ job scheduler, we generally request the following resource limits.
     * We expect Structural Preprocessing to have maximum memory requirements in the range of
       12 GB. But infrequently we have to adjust the memory limit up to 24 GB.
 
+* Diffusion Preprocessing
+  * Time and memory requirements for Diffusion preprocessing will depend upon
+    whether you are running the `eddy` portion of Diffusion preprocessing using
+    the Graphics Processing Unit (GPU) enabled version of the `eddy` binary
+    that is part of FSL. (The FMRIB group at Oxford University recommends using
+    the GPU-enabled version of `eddy` whenever possible.)
+  * Memory requirements for Diffusion preprocessing are generally in the 24-50 GB
+    range.
+  * Walltime requirements can be as high as 36 hours.
+
 * Functional Preprocessing (Volume and Surface based preprocessing combined)
   * Time and memory requirements vary depending on the length of the fMRI scanning session
   * In our protocol, resting state functional scans (rfMRI) are longer duration than task
@@ -717,16 +723,6 @@ job scheduler, we generally request the following resource limits.
     memory limited to 12 GB.
   * Often tfMRI preprocessing takes in the neighborhood of 4 hours and
     rfMRI preprocessing takes in the neighborhood of 10 hours.
-
-* Diffusion Preprocessing
-  * Time and memory requirements for Diffusion preprocessing will depend upon
-    whether you are running the `eddy` portion of Diffusion preprocessing using
-    the Graphics Processing Unit (GPU) enabled version of the `eddy` binary
-    that is part of FSL. (The FMRIB group at Oxford University recommends using
-    the GPU-enabled version of `eddy` whenever possible.)
-  * Memory requirements for Diffusion preprocessing are generally in the 24-50 GB
-    range.
-  * Walltime requirements can be as high as 36 hours.
 
 * Task fMRI Analysis
   * Walltime limits on Task fMRI Analysis are generally set to 24 hours with
