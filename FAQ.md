@@ -85,6 +85,7 @@ Van Essen & Glasser, Neuroimage, 2013).
 Yes, but for the gradient nonlinearity correction [(Jovicich et al., 2006)](https://surfer.nmr.mgh.harvard.edu/pub/articles/jovicich_neuroimage_2006.pdf) you'll need to get the correction coefficients for the WU-customized 'Connectom' scanner (using the "SC72C" gradient coil) from Siemens, since these coefficients are considered to be proprietary information. To access these coefficients, your institution must have a research agreement or be willing to sign a non-disclosure agreement with the vendor. Please contact: 
 
 For USA: [Yulin Chang](mailto:yulin.chang@siemens-healthineers.com)
+
 For rest of world: [Martin Stoltnow](mailto:martin.stoltnow@siemens-healthineers.com)
 
 The gradient unwarping code used by the HCP Pipelines is a customized version of the code originally published by Krish Subramaniam (but no longer actively maintained). The HCP-customized version is available at
