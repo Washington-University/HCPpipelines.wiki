@@ -1,4 +1,4 @@
-Welcome to the [Washington University](http://www.wustl.edu) [HCP](http://www.humanconnectome.org) [Pipelines](https://github.com/Washington-University/Pipelines) wiki!
+Welcome to the [Washington University](http://www.wustl.edu) [HCP](http://www.humanconnectome.org) [Pipelines](https://github.com/Washington-University/HCPpipelines) wiki!
 
 This is the place for documentation of the HCP Pipelines.
 
