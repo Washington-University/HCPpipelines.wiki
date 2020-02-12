@@ -33,7 +33,7 @@ The HCP Pipelines have the following software requirements:
 1. A 64-bit Linux Operating System
 
 2. The [FMRIB Software Library][FSL] (a.k.a. [FSL][FSL]) version
-   6.0.1 or greater installed and configuration file properly sourced.
+   6.0.2 or greater installed and configuration file properly sourced.
 
 3. [FreeSurfer][FreeSurfer] version 6.0 or greater available at
    [http://surfer.nmr.mgh.harvard.edu/fswiki/DownloadAndInstall/](http://surfer.nmr.mgh.harvard.edu/fswiki/DownloadAndInstall/)
@@ -44,7 +44,7 @@ The HCP Pipelines have the following software requirements:
 
    **NB: For now, FreeSurfer 5.3.0-HCP is still supported, but you must use the FreeSurferPipeline-v5.3.0-HCP.sh pipeline script instead.**
 
-4. [Connectome Workbench][Connectome-Workbench] version 1.3.2
+4. [Connectome Workbench][Connectome-Workbench] version 1.4.2
 
    The HCP Pipelines scripts use the `wb_command` which is part of the Connectome Workbench.
    They locate the `wb_command` using an environment variable. Instructions for setting
