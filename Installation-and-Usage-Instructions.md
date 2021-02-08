@@ -33,10 +33,12 @@ The HCP Pipelines have the following software requirements:
 1. A 64-bit Linux Operating System
 
 2. The [FMRIB Software Library][FSL] (a.k.a. [FSL][FSL]) version
-   6.0.2 or greater installed and configuration file properly sourced.
+   6.0.2 or greater installed and configuration file properly sourced.  FSL 6.0.4 is recommended.
 
-3. [FreeSurfer][FreeSurfer] version 6.0 or greater available at
+3. [FreeSurfer][FreeSurfer] version 6.0 available at
    [http://surfer.nmr.mgh.harvard.edu/fswiki/DownloadAndInstall/](http://surfer.nmr.mgh.harvard.edu/fswiki/DownloadAndInstall/)
+   
+   FreeSurfer 7.X is not currently supported due to poor quality surface reconstructions.  
 
    **NB: You *must* create and install a license file for FreeSurfer by
    visiting and submitting the
@@ -44,7 +46,7 @@ The HCP Pipelines have the following software requirements:
 
    **NB: For now, FreeSurfer 5.3.0-HCP is still supported, but you must use the FreeSurferPipeline-v5.3.0-HCP.sh pipeline script instead.**
 
-4. [Connectome Workbench][Connectome-Workbench] version 1.4.2
+4. [Connectome Workbench][Connectome-Workbench] version 1.4.2 or later
 
    The HCP Pipelines scripts use the `wb_command` which is part of the Connectome Workbench.
    They locate the `wb_command` using an environment variable. Instructions for setting
@@ -55,7 +57,7 @@ The HCP Pipelines have the following software requirements:
 
 6. MSM_HOCR v3.0/(github v1.0): https://github.com/ecr05/MSM_HOCR/releases This is the multi-modal surface matching algorithm used in MSMSulc and MSMAll.  
 
-7. FSL FIX v 1.0.67+: https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FIX sICA+FIX is used for cleaning spatially specific structured noise from fMRI data.  Please see this page for supplemental instructions for sICA+FIX: https://github.com/Washington-University/HCPpipelines/blob/master/ICAFIX/README.md 
+7. FSL FIX v 1.0.6.14+: https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FIX sICA+FIX is used for cleaning spatially specific structured noise from fMRI data.  Please see this page for supplemental instructions for sICA+FIX: https://github.com/Washington-University/HCPpipelines/blob/master/ICAFIX/README.md 
 
 -----
 
@@ -125,16 +127,16 @@ The HCP Pipelines have the following software requirements:
 3. Move the compressed tar file that you download to the directory in which you want
    the HCP Pipelines to be installed, e.g.
 
-        $ mv Pipelines-4.0.0.tar.gz ~/projects
+        $ mv Pipelines-4.3.0.tar.gz ~/projects
 
 4. Extract the files from the compressed tar file, e.g.
 
         $ cd ~/projects
-        $ tar xvf Pipelines-4.0.0.tar.gz
+        $ tar xvf Pipelines-4.3.0.tar.gz
 
 5. This will create a directory containing the HCP Pipelines, e.g.
 
-        $ cd ~/projects/Pipelines-4.0.0
+        $ cd ~/projects/Pipelines-4.3.0
         $ ls -F
         DiffusionPreprocessing/  fMRIVolume/      PostFreeSurfer/  TaskfMRIAnalysis/
         Examples/                FreeSurfer/      PreFreeSurfer/   tfMRI/
