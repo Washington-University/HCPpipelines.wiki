@@ -1,7 +1,6 @@
 # HCP Pipelines
 ## Table of Contents
 
-* [Release notes](#release-notes)
 * [Prerequisities](#prerequisites)
 * [Notes on gradient nonlinearity correction](#notes-on-gradient-nonlinearity-correction)
 * [Installation](#installation)
@@ -15,13 +14,6 @@
 * [A note about resource requirements](#a-note-about-resource-requirements)
 * [Hint for detected Out of Memory conditions](#hint-for-detecting-out-of-memory-conditions)
 * [I still have questions](#i-still-have-questions)
-
------
-
-<a id="release-notes"></a>
-## Release notes
-
-TBD - this page is not version-specific, so release notes should probably be on a different page
 
 -----
 
