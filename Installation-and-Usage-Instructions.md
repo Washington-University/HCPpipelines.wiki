@@ -427,11 +427,11 @@ script that needs to be considered.  The `RegName` variable tells
 the pipeline whether to use MSMSulc for surface alignment.  (See
 the [FAQ][FAQ] for further information about MSMSulc.) As distributed,
 the default in `PostFreeSurferPipelineBatch.sh` script assumes that you *do*
-have access to the `msm` binary to use for surface alignment. Therefore,
+have access to the `msm` binary/executable to use for surface alignment. Therefore,
 the `RegName` variable is set to `"MSMSulc"`. Note that your environment script 
 (e.g. `SetUpHCPPipeline.sh`) will need to set
 an additional environment variable which is used by the pipeline
-scripts to locate the `msm` binary.  That environment variable is
+scripts to locate the `msm` binary/executable.  That environment variable is
 `MSMBin` and it is set in the distributed example `SetUpHCPPipeline.sh`
 file as follows:
 
@@ -439,9 +439,9 @@ file as follows:
 
 You will need to either place your `msm` executable binary file
 in the `${HCPPIPEDIR}/MSMBinaries` directory or modify the
-value given to the `MSMBin` environment variable so that it
+value given to the `MSMBINDIR` environment variable so that it
 contains the path to the directory in which you have placed
-your copy of the `msm` executable.
+your copy of the `msm` executable. The `msm` executable/binary file must be named `msm.`
 
 Alternatively, you can use the FreeSurfer surface alignment by setting 
 the `RegName` variable to `"FS"`, although that is not the recommended approach.
