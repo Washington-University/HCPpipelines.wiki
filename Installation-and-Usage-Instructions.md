@@ -432,10 +432,10 @@ the `RegName` variable is set to `"MSMSulc"`. Note that your environment script
 (e.g. `SetUpHCPPipeline.sh`) will need to set
 an additional environment variable which is used by the pipeline
 scripts to locate the `msm` binary/executable.  That environment variable is
-`MSMBin` and it is set in the distributed example `SetUpHCPPipeline.sh`
+`MSMBINDIR` and it is set in the distributed example `SetUpHCPPipeline.sh`
 file as follows:
 
-        export MSMBin=${HCPPIPEDIR}/MSMBinaries
+        export MSMBINDIR=${HCPPIPEDIR}/MSMBinaries
 
 You will need to either place your `msm` executable binary file
 in the `${HCPPIPEDIR}/MSMBinaries` directory or modify the
