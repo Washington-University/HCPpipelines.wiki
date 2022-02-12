@@ -441,7 +441,7 @@ You will need to either place your `msm` executable binary file
 in the `${HCPPIPEDIR}/MSMBinaries` directory or modify the
 value given to the `MSMBINDIR` environment variable so that it
 contains the path to the directory in which you have placed
-your copy of the `msm` executable. The `msm` executable/binary file must be named `msm.`
+your copy of the `msm` executable. The `msm` executable/binary file must be named `msm`.
 
 Alternatively, you can use the FreeSurfer surface alignment by setting 
 the `RegName` variable to `"FS"`, although that is not the recommended approach.
