@@ -45,7 +45,7 @@ The HCP Pipelines have the following software requirements:
    this environment variable are provided below in the
    [Running the HCP Pipelines on example data](#running-the-hcp-pipelines-on-example-data) section.
 
-5. The [HCP version of gradunwarp][HCP-gradunwarp] version 1.1.0 (if gradient nonlinearity correction is to be done.)
+5. The [HCP version of gradunwarp][HCP-gradunwarp] version 1.1.0 (if gradient nonlinearity correction is to be done).
 
 6. MSM_HOCR v3.0/(github v1.0): https://github.com/ecr05/MSM_HOCR/releases This is the multi-modal surface matching algorithm used in MSMSulc and MSMAll.  
 
@@ -81,7 +81,7 @@ The HCP Pipelines have the following software requirements:
    These commented out portions assume that you have placed the gradient
    coefficients file in the standard configuration directory for your
    installation of HCP Pipelines (the `global/config` directory within
-   your HCP Pipelines installation directory.
+   your HCP Pipelines installation directory).
 
 -----
 
@@ -119,16 +119,16 @@ The HCP Pipelines have the following software requirements:
 3. Move the compressed tar file that you download to the directory in which you want
    the HCP Pipelines to be installed, e.g.
 
-        $ mv Pipelines-4.3.0.tar.gz ~/projects
+        $ mv HCPpipelines-4.3.0.tar.gz ~/projects
 
 4. Extract the files from the compressed tar file, e.g.
 
         $ cd ~/projects
-        $ tar xvf Pipelines-4.3.0.tar.gz
+        $ tar xvf HCPpipelines-4.3.0.tar.gz
 
 5. This will create a directory containing the HCP Pipelines, e.g.
 
-        $ cd ~/projects/Pipelines-4.3.0
+        $ cd ~/projects/HCPpipelines-4.3.0
         $ ls -F
         DiffusionPreprocessing/  fMRIVolume/      PostFreeSurfer/  TaskfMRIAnalysis/
         Examples/                FreeSurfer/      PreFreeSurfer/   tfMRI/
