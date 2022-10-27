@@ -130,10 +130,11 @@ The HCP Pipelines have the following software requirements:
 
         $ cd ~/projects/HCPpipelines-4.3.0
         $ ls -F
-        DiffusionPreprocessing/  fMRIVolume/      PostFreeSurfer/  TaskfMRIAnalysis/
-        Examples/                FreeSurfer/      PreFreeSurfer/   tfMRI/
-        FAQ.md                   global/          product.txt      VersionHistory.md*
-        fMRISurface/             LICENSE.md*      README.md        version.txt
+        bedpostX/                fMRIVolume/                        LICENSE.md       product.txt          TaskfMRIAnalysis/
+        DeDriftAndResample/      FreeSurfer/                        MSMAll/          README.md            version.txt
+        DiffusionPreprocessing/  GenerateSpinEchoBiasFieldPrereqs/  MSMConfig/       RestingStateStats/
+        Examples/                global/                            PostFreeSurfer/  show_version*
+        fMRISurface/             ICAFIX/                            PreFreeSurfer/   Supplemental/
         $
 
 6. This newly created directory is your *HCP Pipelines Directory*.
@@ -158,7 +159,7 @@ If you already have (or will be obtaining) the gradient coefficients file
 for the Connectome Skyra scanner used to collect the sample data and want
 to run the pipelines including the steps which perform gradient distortion
 correction, you can download a zip file containing example data
-[here](https://db.humanconnectome.org/app/action/ChooseDownloadResources?project=HCP_Resources&resource=SampleData&filePath=HcpPipelinesExampleDataNonGDC.zip).
+[here](https://db.humanconnectome.org/app/action/ChooseDownloadResources?project=HCP_Resources&resource=SampleData&filePath=HcpPipelinesExampleDataNonGDC.zip). The download requires a ConnectomeDB account and signing of the data use terms as described on p.24 of the [HCP Release Manual](https://www.humanconnectome.org/storage/app/media/documentation/s1200/HCP_S1200_Release_Reference_Manual.pdf).
 
 In that case, you will need to place the obtained gradient coefficients
 file (`coeff_SC72C_Skyra.grad`) in the `global/config` directory within
@@ -167,8 +168,8 @@ your HCP Pipelines Directory.
 If you do not have and are not planning to obtain the gradient coefficients
 file for the Connectome Skyra scanner used to collect the sample data and
 want to run the pipelines on files on which gradient distortion correction
-has already been performed, you should should download a zip file containing
-example data [here](https://db.humanconnectome.org/app/action/ChooseDownloadResources?project=HCP_Resources&resource=SampleData&filePath=HcpPipelinesExampleDataGDC.zip).
+has already been performed, you should download a zip file containing
+example data [here](https://db.humanconnectome.org/app/action/ChooseDownloadResources?project=HCP_Resources&resource=SampleData&filePath=HcpPipelinesExampleDataGDC.zip). The download requires a ConnectomeDB account and signing of the data use terms as described on p.24 of the [HCP Release Manual](https://www.humanconnectome.org/storage/app/media/documentation/s1200/HCP_S1200_Release_Reference_Manual.pdf).
 
 The remainder of these instructions assume you have extracted the example data
 into the directory `~/projects/Pipelines_ExampleData`.  You will need to
@@ -264,7 +265,7 @@ correction step.
 As distributed, the script sets the variable to skip the gradient
 distortion correction step.
 
-You will need to update the setting of this variable if you have
+You will need to update the setting of this variable (and comment out the current setting) if you have
 a gradient coefficients file to use and want to perform the
 gradient distortion correction
 
