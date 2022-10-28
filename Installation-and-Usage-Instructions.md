@@ -302,6 +302,30 @@ and sourcing the FreeSurfer setup script are provided
 but commented out in the `SetUpHCPPipeline.sh` script
 prior to setting `HCPPIPEDIR`.
 
+*`MSMBINDIR` in the `SetUpHCPPipeline.sh` script*
+
+The `MSMBINDIR` variable must provide the path to the directory
+in which to find the [MSM_HOCR v3.0/(github v1.0)](https://github.com/ecr05/MSM_HOCR/releases) multi-modal surface matching algorithm used in MSMSulc and MSMAll. As
+distributed, the `MSMBINDIR` is set with the assumption that
+the necessary `MSM` binary is installed in the
+`${HOME}/pipeline_tools/MSM` directory.
+
+It is very likely that you will need to change the value of the
+`MSMBINDIR` environment variable to indicate the location of your
+installed version of `MSM`.
+
+*`FSL_FIXDIR` in the `SetUpHCPPipeline.sh` script*
+
+The `FSL_FIXDIR` variable must provide the path to the directory
+in which to find [FSL FIX v 1.0.6.14+](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FIX). sICA+FIX is used for cleaning spatially specific structured noise from fMRI data. As
+distributed, the `MSMBINDIR` is set with the assumption that
+the necessary `MSM` binary is installed in the
+`/usr/local/fix` directory.
+
+It is very likely that you will need to change the value of the
+`FSL_FIXDIR` environment variable to indicate the location of your
+installed version of `FSL_FIX`.
+
 *`CARET7DIR` in the `SetUpHCPPipeline.sh` script*
 
 The `CARET7DIR` variable must provide the path to the directory
@@ -364,7 +388,7 @@ standard output (stdout) and standard error (stderr) will have
 been redirected to files in the directory from which you invoked
 the batch script.  The files will be named
 `PreFreeSurferPipeline.sh.o<process-id>` and
-`PreFreeSurferPipeline.sh.e<process-id>' respectively, where
+`PreFreeSurferPipeline.sh.e<process-id>` respectively, where
 `<process-id>` is the operating system assigned unique process
 ID for the running process.
 
