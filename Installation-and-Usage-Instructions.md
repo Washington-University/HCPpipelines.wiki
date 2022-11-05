@@ -47,7 +47,7 @@ The HCP Pipelines have the following software requirements:
 
 5. The [HCP version of gradunwarp][HCP-gradunwarp] version 1.1.0 (if gradient nonlinearity correction is to be done).
 
-6. MSM_HOCR v3.0/(github v1.0): https://github.com/ecr05/MSM_HOCR/releases This is the multi-modal surface matching algorithm used in MSMSulc and MSMAll.  
+6. MSM_HOCR v3.0/(github v1.0): https://github.com/ecr05/MSM_HOCR/releases This is the multi-modal surface matching algorithm used in MSMSulc and MSMAll.  The pre-compiled binaries are fine if they work on your operating system. 
 
 7. FSL FIX v 1.0.6.14+: https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FIX sICA+FIX is used for cleaning spatially specific structured noise from fMRI data.  Please see this page for supplemental instructions for sICA+FIX: https://github.com/Washington-University/HCPpipelines/blob/master/ICAFIX/README.md 
 
