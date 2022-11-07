@@ -36,12 +36,12 @@ The HCP Pipelines have the following software requirements:
    visiting and submitting the
    [FreeSurfer registration form](https://surfer.nmr.mgh.harvard.edu/registration.html).**
 
-   **NB: For now, FreeSurfer 5.3.0-HCP is still supported, but you must use the FreeSurferPipeline-v5.3.0-HCP.sh pipeline script instead.**
+   **NB: For now, FreeSurfer 5.3.0-HCP is still supported, but if you use it you must use the FreeSurferPipeline-v5.3.0-HCP.sh pipeline script instead.**
 
 4. [Connectome Workbench][Connectome-Workbench] version 1.4.2 or later
 
-   The HCP Pipelines scripts use the `wb_command` which is part of the Connectome Workbench.
-   They locate the `wb_command` using an environment variable. Instructions for setting
+   The HCP Pipelines scripts use `wb_command` which is part of the Connectome Workbench.
+   They locate `wb_command` using an environment variable. Instructions for setting
    this environment variable are provided below in the
    [Running the HCP Pipelines on example data](#running-the-hcp-pipelines-on-example-data) section.
 
@@ -141,7 +141,7 @@ The HCP Pipelines have the following software requirements:
 
    In this documentation, in documentation within the script files themselves,
    and elsewhere, we will use the terminology *HCP Pipelines Directory*
-   interchangably with `HCPPIPEDIR`, `$HCPPIPEDIR`, or `${HCPPIPEDIR}`.
+   interchangeably with `HCPPIPEDIR`, `$HCPPIPEDIR`, or `${HCPPIPEDIR}`.
 
    More specifically, `$HCPPIPEDIR` and `${HCPPIPEDIR}` refer to an environment
    variable that will be set to contain the path to your *HCP Pipelines Directory*.
@@ -188,7 +188,7 @@ elsewhere.
 
 Structural preprocessing is subdivided into 3 parts (Pre-FreeSurfer processing,
 FreeSurfer processing, and Post-FreeSurfer processing).  These 3 steps should
-be excuted in the order specified, and each of these 3 parts is implemented
+be executed in the order specified, and each of these 3 parts is implemented
 as a separate `bash` script.
 
 #### Pre-FreeSurfer processing
