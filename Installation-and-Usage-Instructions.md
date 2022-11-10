@@ -37,7 +37,7 @@ The HCP Pipelines have the following software requirements:
    visiting and submitting the
    [FreeSurfer registration form](https://surfer.nmr.mgh.harvard.edu/registration.html).**
 
-   **NB: For now, FreeSurfer 5.3.0-HCP is still supported, but if you use it you must use the FreeSurferPipeline-v5.3.0-HCP.sh pipeline script instead.**
+   **NB: For now, FreeSurfer 5.3.0-HCP (used for original processing of HCP data) is still supported, but if you use it you must use the FreeSurferPipeline-v5.3.0-HCP.sh pipeline script instead,**(i.e. modify FreeSurferPipelineBatch.sh ${queuing_command} line to use ${HCPPIPEDIR}/FreeSurfer/FreeSurferPipeline-v5.3.0-HCP.sh)
 
 4. [Connectome Workbench][Connectome-Workbench] version 1.4.2 or later
 
@@ -257,7 +257,7 @@ variable to reflect where you have installed the HCP Pipelines.
 
 *QUEUE*
 
-The `QUEUE` variable should be set to the processing queue to be used if submitting to a job scheduler (define what that is and why choosing long.q or something else is appropriate). If wanting to run the process locally, comment out `QUEUE`. 
+The `QUEUE` variable should be set to the processing queue to be used if submitting to a job scheduler. The queue names available to you will depend on your cluster configuration and you may need to consult with your cluster admin to choose the appropriate queue. If wanting to run the process locally, comment out `QUEUE`. 
 
 As distributed, the script sets the variable to `hcp-priority.q` and likely will need to be updated.
  
@@ -389,7 +389,7 @@ where 1434030 is the cluster job ID. Similarly, you can monitor errors with a co
 
 
 If your system is not configured to run jobs via an Oracle Grid Engine
-cluster, `fsl_sub` will run the `PreFreeSurferPipeline.sh` script
+cluster or if you have commented out the `QUEUE` setting, `fsl_sub` will run the `PreFreeSurferPipeline.sh` script
 directly on the system from which you launched the batch script.
 Your invocation of the batch script will appear to reach a point
 at which "nothing is happening."  However, the `PreFreeSurferPipeline.sh`
@@ -528,14 +528,9 @@ value is set to "NONE" to skip gradient distortion correction.
 In addition to these variable modifications, you should check or edit
 the contents of the `Tasklist` variable.  This variable holds a space
 delimited list of the functional tasks that you would like preprocessed.
-As distributed, the `Tasklist` variable is set to only process the 2
-HCP EMOTION tasks (`tfMRI_EMOTION_RL` and `tfMRI_EMOTION_LR`).  You
-can add other tasks (e.g. `tfMRI_WM_RL`, `tfMRI_WM_LR`, `tfMRI_SOCIAL_RL`,
-`tfMRI_SOCIAL_RL`, etc.) to the list in the `Tasklist` variable to get
-volume preprocessing to occur on those tasks as well.  The Resting
-State "tasks" can also be preprocessed this way too by adding the
-specification of those tasks (e.g. `rfMRI_REST1_RL`, `rfMRI_REST1_LR`,
-`rfMRI_REST2_RL`, or `rfMRI_REST2_LR`) to the `Tasklist` variable.
+As distributed, the `Tasklist` variable is set to preprocess the 4 HCP resting state runs (`rfMRI_REST1_RL`, `rfMRI_REST1_LR`,`rfMRI_REST2_RL`, and `rfMRI_REST2_LR`) and all 7 
+HCP tasks (2 runs each, e.g. `tfMRI_EMOTION_RL`, `tfMRI_EMOTION_LR`, `tfMRI_WM_RL`, `tfMRI_WM_LR`, `tfMRI_SOCIAL_RL`,
+`tfMRI_SOCIAL_LR`, etc.). The `Tasklist` variable can be modified with fewer tasks or with your own list of task and/or rest runs for the data you are processing.
 
 #### Generic fMRI Surface Preprocessing
 
@@ -549,11 +544,10 @@ near the top of the batch processing script.
 In addition to these variable modifications, you should check or edit
 the contents of the `Tasklist` variable.  This variable holds a space
 delimited list of the functional tasks that you would like preprocessed.
-As distributed, the `Tasklist` variable is set to only process the 2
-HCP EMOTION tasks (`tfMRI_EMOTION_RL` and `tfMRI_EMOTION_LR`).  As
-above in the volume based functional preprocessing, you can add other
-tasks to the list in the `Tasklist` variable including other
-actual tasks or the Resting State "tasks".
+As distributed, as above, the `Tasklist` variable is set to preprocess the 4 HCP resting state runs (`rfMRI_REST1_RL`, `rfMRI_REST1_LR`,`rfMRI_REST2_RL`, and `rfMRI_REST2_LR`) and all 7 
+HCP tasks.  As
+above in the volume based functional preprocessing, you can process fewer or add other
+tasks to the list in the `Tasklist` variable depending on the data to be preprocessed. 
 
 Like the Post-FreeSurfer pipeline, you will also need to set
 the `RegName` variable to either `MSMSulc` or `FS`.
@@ -566,7 +560,7 @@ the `RegName` variable to either `MSMSulc` or `FS`.
 fMRI data can be further processed (after
 Functional Preprocessing is complete) using the FMRIB group's
 ICA-based Xnoiseifer - FIX ([ICA FIX](http://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FIX)).
-This processing regressess out motion timeseries and artifact ICA components (ICA
+This processing regresses out motion timeseries and artifact ICA components (ICA
 run using Melodic and components classified using FIX): ([Salimi-Khorshidi et al 2014](http://www.ncbi.nlm.nih.gov/pubmed/24389422))
 
 See [ICAFIX/README](https://github.com/Washington-University/HCPpipelines/blob/master/ICAFIX/README.md) for further details and [IcaFixProcessingBatch.sh](https://github.com/Washington-University/HCPpipelines/blob/master/Examples/Scripts/IcaFixProcessingBatch.sh) for an example script.
@@ -574,9 +568,7 @@ See [ICAFIX/README](https://github.com/Washington-University/HCPpipelines/blob/m
 
 <a id="MSM-all-pipeline"></a>
 ### MSMAll pipeline
-
-FIX-cleaned fMRI data can be re-registered (after
-ICA FIX processing is complete) using a multi-modal surface matching algorithm MSMAll that uses information from structural and functional preprocessing to better align subjects.
+After Functional Preprocessing and ICA+FIX processing, re-registration of cortical surfaces can be performed in the MSMAll pipeline using cortical folding along with myelin map and resting state functional information (MSMAll).
 
 See [MSM FAQ](https://github.com/Washington-University/HCPpipelines/wiki/FAQ#12-what-is-the-status-of-multimodal-surface-matching-msm) for further details and [MSMAllPipelineBatch.sh](https://github.com/Washington-University/HCPpipelines/blob/master/Examples/Scripts/MSMAllPipelineBatch.sh) for an example script.
 
@@ -584,7 +576,7 @@ See [MSM FAQ](https://github.com/Washington-University/HCPpipelines/wiki/FAQ#12-
 ### Task Analysis
 
 Task fMRI (tfMRI) data can be further processed (after Functional
-Preprocessing is complete) using the `TaskfMRIAnalysisBatch.sh`
+Preprocessing is complete [required], and after ICA+FIX and tICA is complete [recommended]) using the `TaskfMRIAnalysisBatch.sh`
 script in the `${HCPPIPEDIR}/Examples/Scripts` directory.  
 The `TaskfMRIAnalysisBatch.sh` script runs Level 1 and
 Level 2 Task fMRI Analysis.  As has been the case with the other
@@ -596,8 +588,8 @@ In addition to these variable modifications, you should check or edit
 the contents of the `LevelOneTasksList`, `LevelOneFSFsList`, `LevelTwoTaskList`,
 and `LevelTwoFSFList` variables.  As distributed, these variables are
 configured to perform Level 1 task analysis only on the RL and LR conditions
-for the EMOTION task and Level 2 task analysis on the combined results of
-the RL and LR Level 1 analysis for the EMOTION task.  You can add other
+for all 7 HCP tasks and Level 2 task analysis on the combined results of
+the RL and LR Level 1 analysis for each of the 7 tasks, e.g. EMOTION, SOCIAL, WM, etc.  You can add other
 conditions for Level 1 and Level 2 analysis by altering the settings of
 these variables.  Please be aware that changing these settings will
 alter the types of analysis that are done for *all* subjects listed
