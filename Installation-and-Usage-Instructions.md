@@ -288,10 +288,7 @@ Many of the environment variables set in the `SetUpHCPPipeline.sh`
 script are set relative to the `HCPPIPEDIR` environment variable.
 
 As distributed, the setting of the `HCPPIPEDIR` environment
-variable assumes that you have installed the HCP Pipelines
-in the `${HOME}/projects/Pipelines` directory.  You may
-need to change this to reflect your actual installation
-directory.
+variable is blank. Modify this to `export HCPPIPEDIR=${HOME}/projects/Pipelines`or whatever directory you have installed the HCP Pipelines.
 
 As distributed, the `SetUpHCPPipeline.sh` script assumes
 that you have:
@@ -320,6 +317,9 @@ the necessary `MSM` binary is installed in the
 It is very likely that you will need to change the value of the
 `MSMBINDIR` environment variable to indicate the location of your
 installed version of `MSM`.
+
+*`MATLAB_COMPILER_RUNTIME` in the `SetUpHCPPipeline.sh` script*
+If compiled MATLAB is to be used for any of the pipelines that use MATLAB (ICA+FIX) the `MATLAB_COMPILER_RUNTIME` variable must provide the path to the directory in which to find 'R2017b/v93' MCR, which is the version of the MCR used to compile the MATLAB functions specific to the HCPpipelines. 
 
 *`FSL_FIXDIR` in the `SetUpHCPPipeline.sh` script*
 
