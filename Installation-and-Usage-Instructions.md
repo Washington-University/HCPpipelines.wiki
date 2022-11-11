@@ -563,7 +563,7 @@ ICA-based Xnoiseifer - FIX ([ICA FIX](http://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FIX)
 This processing regresses out motion timeseries and artifact ICA components (ICA
 run using Melodic and components classified using FIX): ([Salimi-Khorshidi et al 2014](http://www.ncbi.nlm.nih.gov/pubmed/24389422))
 
-See [ICAFIX/README](https://github.com/Washington-University/HCPpipelines/blob/master/ICAFIX/README.md) for further details and [IcaFixProcessingBatch.sh](https://github.com/Washington-University/HCPpipelines/blob/master/Examples/Scripts/IcaFixProcessingBatch.sh) for an example script.
+See [ICAFIX/README](https://github.com/Washington-University/HCPpipelines/blob/master/ICAFIX/README.md) for further details and [IcaFixProcessingBatch.sh](https://github.com/Washington-University/HCPpipelines/blob/master/Examples/Scripts/IcaFixProcessingBatch.sh) for an example script. As distributed, the `fMRINames` variable is set to run multi-run FIX with bandpass = 0 on two concatenated groups of task runs with `ConcatNames` tfMRI_WM_GAMBLING_MOTOR_RL_LR and tfMRI_LANGUAGE_SOCIAL_RELATIONAL_EMOTION_RL_LR.
 
 
 <a id="MSM-all-pipeline"></a>
