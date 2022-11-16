@@ -225,9 +225,9 @@ verified or edited.  This variable should contain a space delimited
 list of the subject IDs for which you want the Pre-FreeSurfer processing
 to run.
 
-As distributed, this variable is set with the assumption that you will
-run the processing only for the single example subject, which has a
-subject ID of `100307`. If you run the script on two subjects you would list them e.g. "100307 100610".
+As distributed, this variable is set showing the syntax for running the script on two subjects in a space delimited list "100307 100610". Under the assumption that you will
+run the processing only for the single example subject which has a
+subject ID of `100307`, as provided in the example data, you need to change this variable to list only that subject: 
 
        Subjlist="100307"
 
@@ -257,9 +257,9 @@ variable to reflect where you have installed the HCP Pipelines.
 
 *QUEUE*
 
-The `QUEUE` variable should be set to the processing queue to be used if submitting to a job scheduler. The queue names available to you will depend on your cluster configuration and you may need to consult with your cluster admin to choose the appropriate queue. If wanting to run the process locally, comment out `QUEUE`. 
+The `QUEUE` variable should be set to the processing queue to be used if submitting to a job scheduler. The queue names available to you will depend on your cluster configuration and you may need to consult with your cluster admin to choose the appropriate queue. 
 
-As distributed, the script sets the variable to `hcp-priority.q` and likely will need to be updated.
+As distributed, the script sets the variable to `QUEUE=""`, no job scheduler queue therefore run local. If you have a scheduler queue uncomment and modify the line `QUEUE= "hcp-priority.q"` to your queue name.
  
 *GradientDistortionCoeffs*
 
@@ -319,7 +319,7 @@ It is very likely that you will need to change the value of the
 installed version of `MSM`.
 
 *`MATLAB_COMPILER_RUNTIME` in the `SetUpHCPPipeline.sh` script*
-If compiled MATLAB is to be used for any of the pipelines that use MATLAB (ICA+FIX) the `MATLAB_COMPILER_RUNTIME` variable must provide the path to the directory in which to find 'R2017b/v93' MCR, which is the version of the MCR used to compile the MATLAB functions specific to the HCPpipelines. If interpreted MATLAB will be used, the setting of this variable can be incorrect because it will not be used.  
+If compiled MATLAB is to be used for any of the pipelines that use MATLAB (ICA+FIX) the `MATLAB_COMPILER_RUNTIME` variable must provide the path to the directory in which to find 'R2017b/v93' MCR, which is the version of the MCR used to compile the MATLAB functions specific to the HCPpipelines. If interpreted MATLAB will be used, the setting of this variable can be incorrect because compiled MATLAB will not be used.  
 
 *`FSL_FIXDIR` in the `SetUpHCPPipeline.sh` script*
 
@@ -343,7 +343,7 @@ the necessary `wb_command` binary is installed in the
 
 It is very likely that you will need to change the value of the
 `CARET7DIR` environment variable to indicate the location of your
-installed version of the `wb_command`.
+installed version of `wb_command`.
 
 *Running the Pre-FreeSurfer processing after editing the setup script*
 
@@ -389,7 +389,7 @@ where 1434030 is the cluster job ID. Similarly, you can monitor errors with a co
 
 
 If your system is not configured to run jobs via an Oracle Grid Engine
-cluster or if you have commented out the `QUEUE` setting, `fsl_sub` will run the `PreFreeSurferPipeline.sh` script
+cluster or if you have left the `QUEUE` setting blank, `fsl_sub` will run the `PreFreeSurferPipeline.sh` script
 directly on the system from which you launched the batch script.
 Your invocation of the batch script will appear to reach a point
 at which "nothing is happening."  However, the `PreFreeSurferPipeline.sh`
@@ -520,9 +520,9 @@ The `GenericfMRIVolumeProcessingPipelineBatch.sh` script in the `${HCPPIPEDIR}/E
 directory is the starting
 point for running volumetric functional preprocessing.  Like the sample
 scripts mentioned above, you will need to verify or edit the `StudyFolder`,
-`Subjlist`, and `EnvironmentScript` variables defined near the top of the
+`Subjlist`, `EnvironmentScript`, and `QUEUE` variables defined near the top of the
 batch processing script.  Additionally, you will need to verify or
-edit the `GradientDistortionCoeffs` variable. As distributed, this
+edit the `GradientDistortionCoeffs` variable near the bottom of the script. As distributed, this
 value is set to "NONE" to skip gradient distortion correction.
 
 In addition to these variable modifications, you should check or edit
@@ -563,14 +563,14 @@ ICA-based Xnoiseifer - FIX ([ICA FIX](http://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FIX)
 This processing regresses out motion timeseries and artifact ICA components (ICA
 run using Melodic and components classified using FIX): ([Salimi-Khorshidi et al 2014](http://www.ncbi.nlm.nih.gov/pubmed/24389422))
 
-See [ICAFIX/README](https://github.com/Washington-University/HCPpipelines/blob/master/ICAFIX/README.md) for further details and [IcaFixProcessingBatch.sh](https://github.com/Washington-University/HCPpipelines/blob/master/Examples/Scripts/IcaFixProcessingBatch.sh) for an example script. As distributed, the `fMRINames` variable is set to run multi-run FIX with bandpass = 0 on two concatenated groups of task runs with `ConcatNames` tfMRI_WM_GAMBLING_MOTOR_RL_LR and tfMRI_LANGUAGE_SOCIAL_RELATIONAL_EMOTION_RL_LR.
+See [ICAFIX/README](https://github.com/Washington-University/HCPpipelines/blob/master/ICAFIX/README.md) for further details and [IcaFixProcessingBatch.sh](https://github.com/Washington-University/HCPpipelines/blob/master/Examples/Scripts/IcaFixProcessingBatch.sh) for an example script. As distributed, the `fMRINames` variable is set to run multi-run FIX with bandpass = 0 on two concatenated groups of task runs with `ConcatNames` tfMRI_WM_GAMBLING_MOTOR_RL_LR and tfMRI_LANGUAGE_SOCIAL_RELATIONAL_EMOTION_RL_LR. You may want to modify this to include Resting State runs in `fMRINames` and `ConcatNames`.
 
 
 <a id="MSM-all-pipeline"></a>
 ### MSMAll pipeline
 After Functional Preprocessing and ICA+FIX processing, re-registration of cortical surfaces can be performed in the MSMAll pipeline using cortical folding along with myelin map and resting state functional information (MSMAll).
 
-See [MSM FAQ](https://github.com/Washington-University/HCPpipelines/wiki/FAQ#12-what-is-the-status-of-multimodal-surface-matching-msm) for further details and [MSMAllPipelineBatch.sh](https://github.com/Washington-University/HCPpipelines/blob/master/Examples/Scripts/MSMAllPipelineBatch.sh) for an example script.
+See [MSM FAQ](https://github.com/Washington-University/HCPpipelines/wiki/FAQ#12-what-is-the-status-of-multimodal-surface-matching-msm) and [MSMAll/README](https://github.com/Washington-University/HCPpipelines/tree/master/MSMAll) for further details and [MSMAllPipelineBatch.sh](https://github.com/Washington-University/HCPpipelines/blob/master/Examples/Scripts/MSMAllPipelineBatch.sh) for an example script.
 
 <a id="task-analysis"></a>
 ### Task Analysis
