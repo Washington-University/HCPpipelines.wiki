@@ -820,7 +820,8 @@ searching the stdout and stderr files for return status codes of 137.
 ## I still have questions
 
 
-Please review the [FAQ][FAQ].  You can also search the [hcp-users archive][hcp-users-archive], and if you don't find an answer there, use the HCP/CCF [contact page][contact-page] to sign up for the hcp-users list (on the bottom right), or use the contact form if you don't want your inquiry to be public.
+Please review the [FAQ][FAQ].  You can also search the [hcp-users Google Group] or the older [hcp-users-archive]. If you don't find an answer there, go to the [hcp-users Google Group] and click Sign In. For instructions on joining without a Google account: [hcp-users-join-wiki]. You can also use the contact form on the HCP/CCF [contact page](https://www.humanconnectome.org/contact-us) if you don't want your inquiry to be public.
+
 
 -----
 
@@ -837,3 +838,5 @@ Please review the [FAQ][FAQ].  You can also search the [hcp-users archive][hcp-u
 [Connectome-Workbench]: http://www.humanconnectome.org/software/connectome-workbench.html
 [hcp-users-archive]: https://www.mail-archive.com/hcp-users@humanconnectome.org/
 [contact-page]: https://www.humanconnectome.org/contact-us
+[hcp-users Google Group]: https://groups.google.com/u/2/a/humanconnectome.org/g/hcp-users
+[hcp-users-join-wiki]: https://wiki.humanconnectome.org/pages/viewpage.action?pageId=140509193
