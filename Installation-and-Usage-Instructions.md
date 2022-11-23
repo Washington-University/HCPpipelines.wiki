@@ -576,7 +576,7 @@ See [MSM FAQ](https://github.com/Washington-University/HCPpipelines/wiki/FAQ#12-
 ### Task Analysis
 
 Task fMRI (tfMRI) data can be further processed (after Functional
-Preprocessing is complete [required], and after ICA+FIX and tICA is complete [recommended]) using the `TaskfMRIAnalysisBatch.sh`
+Preprocessing is complete [required], and after ICA+FIX and temporal ICA (tICA) is complete [recommended]) using the `TaskfMRIAnalysisBatch.sh`
 script in the `${HCPPIPEDIR}/Examples/Scripts` directory.  
 The `TaskfMRIAnalysisBatch.sh` script runs Level 1 and
 Level 2 Task fMRI Analysis.  As has been the case with the other
