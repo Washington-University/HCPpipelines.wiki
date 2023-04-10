@@ -26,7 +26,7 @@ The HCP Pipelines have the following software requirements:
 1. A 64-bit Linux Operating System
 
 2. The [FMRIB Software Library][FSL] (a.k.a. [FSL][FSL]) version
-   6.0.2 or greater installed and configuration file properly sourced.  The latest version FSL 6.0.5 is recommended.
+   6.0.2 or greater installed and configuration file properly sourced.  The latest version of FSL is recommended.
 
 3. [FreeSurfer][FreeSurfer] **version 6.0** available at
    [http://surfer.nmr.mgh.harvard.edu/fswiki/DownloadAndInstall/](http://surfer.nmr.mgh.harvard.edu/fswiki/DownloadAndInstall/)
