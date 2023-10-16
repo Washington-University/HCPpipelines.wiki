@@ -325,7 +325,7 @@ If compiled MATLAB is to be used for any of the pipelines that use MATLAB (ICA+F
 
 The `FSL_FIXDIR` variable must provide the path to the directory
 in which to find [FSL FIX v 1.0.6.14+](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FIX). sICA+FIX is used for cleaning spatially specific structured noise from fMRI data. As
-distributed, the `FSL_FIXDIR` is set with the assumption that
+distributed, the `MSMBINDIR` is set with the assumption that
 the necessary `MSM` binary is installed in the
 `/usr/local/fix` directory.
 
