@@ -319,7 +319,7 @@ It is very likely that you will need to change the value of the
 installed version of `MSM`.
 
 *`MATLAB_COMPILER_RUNTIME` in the `SetUpHCPPipeline.sh` script*
-If compiled MATLAB is to be used for any of the pipelines that use MATLAB (ICA+FIX) the `MATLAB_COMPILER_RUNTIME` variable must provide the path to the directory in which to find 'R2017b/v93' MCR, which is the version of the MCR used to compile the MATLAB functions specific to the HCPpipelines. If interpreted MATLAB will be used, the setting of this variable can be incorrect because compiled MATLAB will not be used.  
+If compiled MATLAB is to be used for any of the pipelines that use MATLAB (ICA+FIX) the `MATLAB_COMPILER_RUNTIME` variable must provide the path to the directory in which to find 'R2022b/v9.13' MCR, which is the version of the MCR used to compile the MATLAB functions specific to the HCPpipelines. If interpreted MATLAB will be used, the setting of this variable can be incorrect because compiled MATLAB will not be used.  
 
 *`FSL_FIXDIR` in the `SetUpHCPPipeline.sh` script*
 
