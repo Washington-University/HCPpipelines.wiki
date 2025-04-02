@@ -39,7 +39,7 @@ The HCP Pipelines have the following software requirements:
 
    **NB: For now, FreeSurfer 5.3.0-HCP (used for original processing of HCP data) is still supported, but if you use it you must use the FreeSurferPipeline-v5.3.0-HCP.sh pipeline script instead,**(i.e. modify FreeSurferPipelineBatch.sh ${queuing_command} line to use ${HCPPIPEDIR}/FreeSurfer/FreeSurferPipeline-v5.3.0-HCP.sh)
 
-4. [Connectome Workbench][Connectome-Workbench] version 1.4.2 or later
+4. [Connectome Workbench][Connectome-Workbench] version 2.0.1 or later
 
    The HCP Pipelines scripts use `wb_command` which is part of the Connectome Workbench.
    They locate `wb_command` using an environment variable. Instructions for setting
@@ -50,7 +50,7 @@ The HCP Pipelines have the following software requirements:
 
 6. MSM_HOCR v3.0/(github v1.0): https://github.com/ecr05/MSM_HOCR/releases This is the multi-modal surface matching algorithm used in MSMSulc and MSMAll.  The pre-compiled binaries are fine if they work on your operating system. 
 
-7. FSL FIX v 1.0.6.14+: https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FIX sICA+FIX is used for cleaning spatially specific structured noise from fMRI data.  Please see this page for supplemental instructions for sICA+FIX: https://github.com/Washington-University/HCPpipelines/blob/master/ICAFIX/README.md 
+OPTIONAL PYFIX IS NOW THE RECOMMENDED DEFAULT: FSL FIX v 1.0.6.14+: https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FIX sICA+FIX is used for cleaning spatially specific structured noise from fMRI data.  Please see this page for supplemental instructions for sICA+FIX: https://github.com/Washington-University/HCPpipelines/blob/master/ICAFIX/README.md 
 
 -----
 
