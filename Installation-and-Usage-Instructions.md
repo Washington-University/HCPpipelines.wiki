@@ -46,7 +46,7 @@ The HCP Pipelines have the following software requirements:
    this environment variable are provided below in the
    [Running the HCP Pipelines on example data](#running-the-hcp-pipelines-on-example-data) section.
 
-5. The [HCP version of gradunwarp][HCP-gradunwarp] version 1.1.0 (gradient_unwarp.py, if gradient nonlinearity correction is to be done).
+5. The [HCP version of gradunwarp][HCP-gradunwarp] version 1.2.3 or later (gradient_unwarp.py, if gradient nonlinearity correction is to be done).
 
 6. MSM_HOCR v3.0/(github v1.0): https://github.com/ecr05/MSM_HOCR/releases This is the multi-modal surface matching algorithm used in MSMSulc and MSMAll.  The pre-compiled binaries are fine if they work on your operating system. 
 
