@@ -50,6 +50,8 @@ The HCP Pipelines have the following software requirements:
 
 6. MSM_HOCR v3.0/(github v1.0): https://github.com/ecr05/MSM_HOCR/releases This is the multi-modal surface matching algorithm used in MSMSulc and MSMAll.  The pre-compiled binaries are fine if they work on your operating system. 
 
+7. A Python 3 environment (see [here](https://github.com/Washington-University/HCPpipelines/wiki/Installation-and-Usage-Instructions/The%20installation%20of%20HCP%20python%20conda%20env%20conda%20env%20create%20-f%20environment.yml%20If%20using%20the%20native%20env,%20please%20specify%20--python-interpreter%20and%20an%20example%20would%20be%20--python-interpreter=/my/conda/path/envs/hcp_python_env/bin/python3.)) for use with the [Compensated Cortical Thickness Pipeline](https://github.com/Washington-University/HCPpipelines/pull/300) (part of Post-FreeSurfer) and ICAFIX pipelines, along with several standard packages (numpy, os, math, nibabel, concurrent.futures, and multiprocessing; more details provided in the scripts).
+
 OPTIONAL PYFIX IS NOW THE RECOMMENDED DEFAULT: FSL FIX v 1.0.6.14+: https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FIX sICA+FIX is used for cleaning spatially specific structured noise from fMRI data.  Please see this page for supplemental instructions for sICA+FIX: https://github.com/Washington-University/HCPpipelines/blob/master/ICAFIX/README.md 
 
 -----
