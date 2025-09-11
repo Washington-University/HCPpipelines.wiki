@@ -107,11 +107,6 @@ OPTIONAL PYFIX IS NOW THE RECOMMENDED DEFAULT: FSL FIX v 1.0.6.14+: https://fsl.
 
      * For Linux, FreeSurfer is distributed in gzipped tarballs for CentOS 4 and CentOS 6.
 
-     * The instructions [here](http://simnibs.de/installation/installfsandfsl) provide
-       guidance for installing FreeSurfer on Ubuntu.  If following the instructions
-       there, be sure to download version 6.0 of FreeSurfer and not version
-       5.1.0 as those instructions indicate.
-
      * Ubuntu (at least starting with version 12.04 and running through version 14.04 LTS)
        is missing a library that is used by some parts of FreeSurfer.  To install
        that library enter `$ sudo apt-get install libjpeg62`.
